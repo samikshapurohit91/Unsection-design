@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(2, 12, 20);
+}
+.head{
+    height: 8%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(53, 52, 52);
+
+
+    h2{
+         margin-top: 10px;
+        color: white;
+        margin-left: 10px;
+    }
+
+
+    a{
+        margin-top: 10px;
+        color: white;
+        text-decoration: none;
+
+    }
+    .button{
+
+    
+
+        
+         height: 35px;
+         padding: 10px;
+         
+        background: yellow;
+        border-radius: 15px;
+        margin-top: 5px;
+    }
+
+    
+}
+
+.nav{
+    
+    height: 8%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(53, 52, 52);
+    
+
+    button{
+        margin-top: 7px;
+        color: white;
+        border-radius: 15px;
+         height: 35px;
+         padding: 10px;
+         background: none;
+         
+    }
+}
+.content{
+    
+    height: 60%;
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    
+
+    .left{
+
+         height: 100%;
+        width:100%; 
+
+        h1{ 
+            color: white;
+            
+              /* margin-top: 4%;   */
+            margin-left: 8%;
+            padding-top: 0%;
+            font-size: 1.5cm;
+             
+
+        
+
+
+            
+        }
+        h4{
+            color: white;
+            
+              margin-top: 1.5%;  
+            margin-left: 8%;
+            padding-top: 0%;
+
+        }
+    }
+
+
+
+        /* h1{
+            <style>
+        h1{
+            color: chartreuse;
+            padding: 5%;
+            margin-top: 10%;
+            margin-left: 12%;
+            padding-top: 0%;
+            font-size: 1.5cm;
+        }
+        p{
+            color: azure;
+            padding-left: 15%;
+            
+        }
+        }
+        p{
+            color: azure;
+            padding-left: 15%;
+            
+        }
+
+
+
+ */
+
+
+
+
+    button{
+        
+        color: white;
+        border-radius: 15px;
+         height: 35px;
+         padding: 10px;
+         background: none;
+         margin-left: 75px;
+         margin-top: 20px;
+    }
+        
+
+
+.right{
+     height: 400px;
+        width: 500px;
+        margin-right: 80px;
+    
+        /* width:100%;height: 100%; */
+        /* margin-left: 50%; */
+        /* padding-left: 300px; */
+
+    .img{
+
+        height: 400px;
+        width: 500px;
+        margin-right: 200px;
+        
+
+        
+        
+        
+
+    }
+    h5{
+        color: white;
+        margin-top: 5px;
+    }
+    /* .h5{
+        color: white;
+        font-size: 1cm;
+        margin-top: 5px;
+        z-index: +1;
+
+    } */
+}
+}
+ .foot{
+    margin-top: 25px;
+    height: 15%;
+    width: 100%;
+    display: flex;
+     justify-content: space-evenly;
+
+    button{
+        
+         color: white;
+        border-radius: 10px;
+        height: 30px;
+        width: fit-content;
+         
+         padding: 10px 15px;
+         
+         background: none;
+         
+        
+        
+         
+
+    }
+}
+
+       
